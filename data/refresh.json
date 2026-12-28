@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-21T15:26:28+00:00",
+  "refreshed_at": "2026-12-28T16:42:51+00:00",
   "changed": [
     "hdfc-large-cap-fund-direct-growth",
     "hdfc-equity-fund-direct-growth",
@@ -15,16 +15,16 @@
     },
     "chunking": {
       "ok": true,
-      "chunks": 3014
+      "chunks": 3017
     },
     "embedding": {
       "ok": true,
-      "count": 3014,
+      "count": 3017,
       "dim": 384
     },
     "vector_store": {
       "ok": true,
-      "count": 3014,
+      "count": 3017,
       "collection": "groww_hdfc_faq"
     }
   }

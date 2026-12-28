@@ -1116,6 +1116,7 @@
   "hdfc-equity-fund-direct-growth::0569",
   "hdfc-equity-fund-direct-growth::0570",
   "hdfc-equity-fund-direct-growth::0571",
+  "hdfc-equity-fund-direct-growth::0572",
   "hdfc-elss-tax-saver-fund-direct-plan-growth::0000",
   "hdfc-elss-tax-saver-fund-direct-plan-growth::0001",
   "hdfc-elss-tax-saver-fund-direct-plan-growth::0002",
@@ -1641,6 +1642,7 @@
   "hdfc-elss-tax-saver-fund-direct-plan-growth::0522",
   "hdfc-elss-tax-saver-fund-direct-plan-growth::0523",
   "hdfc-elss-tax-saver-fund-direct-plan-growth::0524",
+  "hdfc-elss-tax-saver-fund-direct-plan-growth::0525",
   "hdfc-small-cap-fund-direct-growth::0000",
   "hdfc-small-cap-fund-direct-growth::0001",
   "hdfc-small-cap-fund-direct-growth::0002",
@@ -3012,5 +3014,6 @@
   "hdfc-balanced-advantage-fund-direct-growth::0792",
   "hdfc-balanced-advantage-fund-direct-growth::0793",
   "hdfc-balanced-advantage-fund-direct-growth::0794",
-  "hdfc-balanced-advantage-fund-direct-growth::0795"
+  "hdfc-balanced-advantage-fund-direct-growth::0795",
+  "hdfc-balanced-advantage-fund-direct-growth::0796"
 ]
